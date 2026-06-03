@@ -10,8 +10,11 @@ A professional weather dashboard that shows real-time weather data for any city 
 - Auto-detects your current location
 - Responsive design (works on mobile, tablet, desktop)
 
+<<<<<<< HEAD
 ## Live Demo
 
+=======
+>>>>>>> 589978c386f1885dbf2551bd9629af4daea4af0f
 ## Tech Stack
 
 - React 18
@@ -21,6 +24,10 @@ A professional weather dashboard that shows real-time weather data for any city 
 
 ## Installation
 
+<<<<<<< HEAD
+=======
+```bash
+>>>>>>> 589978c386f1885dbf2551bd9629af4daea4af0f
 # Clone the repository
 git clone https://github.com/Readesign638/skyio-weather-app.git
 
@@ -30,6 +37,11 @@ cd skyio-weather-app
 # Install dependencies
 npm install
 
+<<<<<<< HEAD
 
 # Start the app
 npm start
+=======
+# Start the app
+npm start
+>>>>>>> 589978c386f1885dbf2551bd9629af4daea4af0f
